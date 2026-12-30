@@ -3,6 +3,10 @@
 
 name: Jupyter Book (via myst) GitHub Pages Deploy
 on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 0 * * 1'
+      timezone: America/Detroit
   push:
     # Runs on pushes targeting the default branch
     branches: [main]
@@ -24,12 +28,21 @@ concurrency:
   cancel-in-progress: false
 jobs:
   deploy:
+    if: github.ref == 'refs/heads/main'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage released course materials
+        run: |
+          python -m pip install PyYAML==6.0.3
+          python -B scripts/test_release.py
+          python scripts/release.py _release
       - name: Setup Pages
         uses: actions/configure-pages@v3
       - uses: actions/setup-node@v4
@@ -38,11 +51,12 @@ jobs:
       - name: Install Jupyter Book (via myst)
         run: npm install -g jupyter-book
       - name: Build HTML Assets
+        working-directory: _release
         run: jupyter-book build --html
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: './_build/html'
+          path: './_release/_build/html'
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4

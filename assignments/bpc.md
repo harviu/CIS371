@@ -26,7 +26,7 @@ You may copy all necessary code from your previous project **Custom Drink Maker*
 
 ### 1. Firebase Setup
 
-- Follow the exercise on the last page of this [Firestore slide](../assets/pdf/Firestore-I.pdf).
+- Follow the exercise on the last page of this [Firestore slide](<../assets/pdf/Firestore I.pdf>).
 - Copy your Firebase config into the firebase.ts file provided in your repository.
 - Enable Cloud Firestore.
 - Enable Firebase Authentication and turn on Google Sign-In.

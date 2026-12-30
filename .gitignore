@@ -1,4 +1,5 @@
 # Jupyter Book / MyST generated output
 _build/
+_release/
 
 .DS_Store

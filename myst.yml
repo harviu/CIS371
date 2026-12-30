@@ -10,7 +10,7 @@ project:
       note: Original site builder
   copyright: "2027"
   github: harviu/CIS371
-  # Unreleased assignments: remove exclusions and restore TOC entries when ready.
+  # Keep the complete TOC here. scripts/release.py filters it for GitHub Pages.
   toc:
     - file: syllabus.md
       title: Welcome
