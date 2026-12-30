@@ -8,7 +8,7 @@ project:
   contributors:
     - name: Dr. Yong Zhuang
       note: Original site builder
-  copyright: "2026"
+  copyright: "2027"
   github: harviu/CIS371
   # Unreleased assignments: remove exclusions and restore TOC entries when ready.
   toc:
