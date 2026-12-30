@@ -159,7 +159,7 @@ You should also add:
 - Each user can view only their own saved beverages
 - Selecting a saved beverage updates the preview in the mug
 
-Reference demo: [Expected Outcome Demo](https://gvsu-cis371.github.io/BrewPortalInTheCloud/)
+Reference demo: [Expected Outcome Demo](https://harviu.github.io/BrewPortalInTheCloud-Expected/)
 
 ## Grading Rubric
 

@@ -36,7 +36,7 @@ Use the [Assignment 4 template](https://github.com/harviu/cis371-assignment4) to
 
 Focus on implementing the required functionality; the aesthetic design of the radio button list, text box, and button is secondary.
 
-- [Expected Outcome Demo](https://gvsu-cis371.github.io/BrewSave/)
+- [Expected Outcome Demo](https://harviu.github.io/BrewSave-Expected/)
 
 ## Grading Rubrics
 

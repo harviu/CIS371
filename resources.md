@@ -137,8 +137,8 @@
 - [Computed Properties](https://vuejs.org/guide/essentials/computed.html)
 - [Slots](https://play.vuejs.org/#eNqFVE2P0zAQ/Ssj76GXbcMKVKEQKu2ilQAhQMAxFzeZJN51bMt2SpdV/ztjJ2mTgrqXKJ733ny8cfLMbo1Z7TpkKctcYYXx4NB3ZpMr0RptPdxxh1/4k+48VFa3sFglp1CQLnKVJb2WVHTw2BrJPdIJIDuR45kiIw67pZPapw3yEu2AEt7cbD6iRWhF3XjYInAwvEbwwkvMEoKHRMmk0hAym1siW15bbhqotAXfUCYuFBRaeVR+lSVhupGtSuBKE8mCVjiA541eVVr7aYsmdrhw4HSLMTMvPAhV6Un2aXvhOHNigrJrNnc0LGOuLcUOCsmde5+zWE0otDkbK507GGwFxVskeo8Rl5ZE4WNzM00WHJrrz/kTRnZux7Rej/1bb6LJEppn7kG8OM4/yX7gngzPvXjLi8fa6k6Vy0JLbVOQ4WpsZYfvBoa2NMzSa5PCjdnTWqQo4aooioEw6K7W6/UQqcjGpRN/MIVXq7fYxvAhPOJtuVy6tojqpOi9fEFTaMvlICFv4qy0eu9ooZWoVw9OK9p8TBK23Boh0X4zXmjlcpaO6XPGpdS/P8eYtx1ej/GiweLxP/EHtw+xnH236NDuMGdHzHNbo+/h+59fcU/vR7DVZSeJfQH8geR1F3rsaXc0NrU94cVuP8WfiVD1L3e/p8/QjUOFRqMpkZ8zuv4fLox+avf16s1g5oEd/gJzcpCg)
 - London Fog
-  - [Demo](https://stackblitz.com/github/GVSU-CIS371/sample-code/tree/main/Vue.js/Components/LondonFog)
-  - [Code](https://github.com/GVSU-CIS371/london-fog)
+  - [Demo](https://stackblitz.com/github/harviu/sample-code-CIS371/tree/main/Vue.js/Components/LondonFog)
+  - [Code](https://github.com/harviu/london-fog)
 
 ```
 
@@ -150,18 +150,18 @@
 :class: full-width
 - [Promises](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Promises)
 - Pinia State
-  - [Two-way Binding](https://stackblitz.com/edit/vitejs-vite-xp2qjr?file=src%2Fstores%2FItemStore.ts)
-  - [v-for](https://stackblitz.com/edit/vitejs-vite-reponi?file=src%2Fstores%2FItemStore.ts)
+  - [Two-way Binding](https://stackblitz.com/edit/vitejs-vite-razsfhxy?file=src%2Fstores%2FItemStore.ts)
+  - [v-for](https://stackblitz.com/edit/vitejs-vite-iyxqlm7c?file=src%2Fstores%2FItemStore.ts)
 - Pinia Actions
-  - [Two-way Binding](https://stackblitz.com/edit/vitejs-vite-xp2qjr?file=src%2Fstores%2FItemStore.ts)
-  - [De-structure](https://stackblitz.com/edit/vitejs-vite-tjghxg?file=src%2FApp.vue,src%2Fstores%2FUserStore.ts)
+  - [Two-way Binding](https://stackblitz.com/edit/vitejs-vite-razsfhxy?file=src%2Fstores%2FItemStore.ts)
+  - [De-structure](https://stackblitz.com/edit/vitejs-vite-xcdr6nub?file=src%2FApp.vue,src%2Fstores%2FUserStore.ts)
 - Pinia Getters
-  - [Getters](https://stackblitz.com/edit/vitejs-vite-2h63ty?file=src%2FApp.vue)
+  - [Getters](https://stackblitz.com/edit/vitejs-vite-pyjx4n9w?file=src%2FApp.vue)
 - Pinia
-  - [Subscribe to actions](https://stackblitz.com/edit/vitejs-vite-71yy8b?file=src%2FApp.vue)
-  - [Subscribe to the state](https://stackblitz.com/edit/vitejs-vite-rkusk7?file=src%2FApp.vue)
-  - [Patch](https://stackblitz.com/edit/vitejs-vite-v9dz2p?file=src%2FApp.vue)
-  - [Shopping Cart Example](https://stackblitz.com/github/GVSU-CIS371/sample-code/tree/main/Vue.js/Pinia/ShoppingCart)
+  - [Subscribe to actions](https://stackblitz.com/edit/vitejs-vite-1qggsscr?file=src%2FApp.vue)
+  - [Subscribe to the state](https://stackblitz.com/edit/vitejs-vite-ysmnxzs1?file=src%2FApp.vue)
+  - [Patch](https://stackblitz.com/edit/vitejs-vite-1h5cccda?file=src%2FApp.vue)
+  - [Shopping Cart Example](https://stackblitz.com/github/harviu/sample-code-CIS371/tree/main/Vue.js/Pinia/ShoppingCart)
   - [Refresh-proof your Pinia Stores](https://www.vuemastery.com/blog/refresh-proof-your-pinia-stores/)
   - Online Doc
     - [State](https://pinia.vuejs.org/core-concepts/state.html)
@@ -178,11 +178,11 @@
 - Vue Router
   - [Offical Website](https://router.vuejs.org/)
   - Weather App
-    - [Demo](https://stackblitz.com/github/GVSU-CIS371/sample-code/tree/main/Vue.js/VueRouter/WeatherApp)
-    - [Code](https://github.com/GVSU-CIS371/sample-code/tree/main/Vue.js/VueRouter/WeatherApp)
+    - [Demo](https://stackblitz.com/github/harviu/sample-code-CIS371/tree/main/Vue.js/VueRouter/WeatherApp)
+    - [Code](https://github.com/harviu/sample-code-CIS371/tree/main/Vue.js/VueRouter/WeatherApp)
   - Random User App
-    - [Demo](https://stackblitz.com/github/GVSU-CIS371/sample-code/tree/main/Vue.js/VueRouter/RandomUserApp)
-    - [Code](https://github.com/GVSU-CIS371/sample-code/tree/main/Vue.js/VueRouter/RandomUserApp)
+    - [Demo](https://stackblitz.com/github/harviu/sample-code-CIS371/tree/main/Vue.js/VueRouter/RandomUserApp)
+    - [Code](https://github.com/harviu/sample-code-CIS371/tree/main/Vue.js/VueRouter/RandomUserApp)
 - Vueify
   - [Offical Website](https://vuetifyjs.com/en/)
   - [Online PlayGround](https://typescriptlang.org/play)
@@ -215,8 +215,8 @@
 - [Firebase Console](https://console.firebase.google.com/)
 - [Firestore offical Documentation](https://firebase.google.com/docs/firestore)
 - [await vs. .then()](https://www.typescriptlang.org/play?#code/MYewdgzgLgBAllApgWwjAvDA2gb3gEwC4YBGAGhn0QBsBDAT2ICYAGNmAXwrziJiYpU6jUmxacAugG4AsACh5AekUwAynGQBXOknwwADgCcQyOBEQwAZprDAoccPOu374A8eCIIEAJJJkABQIKIS0YPQAlDA48jAwhohQmoZgMGCIAO4wAArGpuYBAQkQINQAbohR6AB80bFxMOZQACoaiCCaUIVVtTFyDQ2gkKWIAHTUIADmAQAGuSCe3oh6ACQ4wcijvBwzEbL9A-FepRVB-lv4e-VxXPDnQgxXBxxPHPJKKqqIAI6aiGD2WjUdwLLwQOBgSYwDIIAAWMFoEHotkUtAytAQ8kRyOAVhsdgcqSMoO8X1+-0B1Go9ACUT6cSGJWoYwm0wARGS-gC4EDqTAAjCoPC0RioBFCGynnFLCBDPzGbANjAQJY7igIHTrgj0QgQYtfP4zigpYdGSNxlNZgERQgogAxCFmWHLPVgiFQtYbC47E1vOR+j4wADC4GAyQSANd3nd0LhMFGQv+tKc+NcRI8YJDtnDFOptLqBzNzIt7KzYcMEagfIFcYTzrAtPFkv2cQ2EFGMsMAFFaMBYYUNj0CwNifq-CgjcgInWk-masPTeAmSzLTMAjOGxF7Y6IM69KO3ZCYJ7zttdi2Gi8L1f5AG5AfST8uZS89PEw25716g+IGWcwDX32G85CAA)
-- [Firebase CRUD Operations and Listener](https://github.com/GVSU-CIS371/sample-code/tree/main/Firebase/Firestore/CRUD)
-- [Firebase Authentication](https://github.com/GVSU-CIS371/sample-code/tree/main/Firebase/Authentication/SigninSignup)
+- [Firebase CRUD Operations and Listener](https://github.com/harviu/sample-code-CIS371/tree/main/Firebase/Firestore/CRUD)
+- [Firebase Authentication](https://github.com/harviu/sample-code-CIS371/tree/main/Firebase/Authentication/SigninSignup)
 ```
 
 (content:references:w14)=
