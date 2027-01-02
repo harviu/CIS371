@@ -2,21 +2,18 @@
 
 ## Objectives
 
-- Apply and demonstrate the skills learned throughout the semester.
-- Gain experience in developing a functional web application.
-- Work collaboratively on a moderately complex project.
+- Apply the skills you practice in the web programming labs to a project of your own.
+- Design, build, and deploy an interactive web application that solves a problem for its users.
 
 ## Project Overview
 
-You will work in **groups (up to 4 members per team)** to develop a **web application** that is useful for you and other users with similar interests.  
+Course assignments are **web programming labs**. For the term project, choose an interesting problem and turn your own idea for solving it into an **ambitious web application**. Who faces the problem? What will your app help them do that they find difficult today?
 
-Your app should **not** be just a static webpage but should include **interactive features** and **database integration**.
+You can work alone or with one or two classmates (**1–3 students per project**). **You may use AI freely throughout the term project.**
 
-You may draw inspiration from existing web or mobile apps, but your implementation must be original in design and functionality. 
+Your app must include **interactive features** and **database integration**. You can draw inspiration from existing apps and learn from tutorials, but your app's design and functionality must be original. Do not submit an unmodified tutorial project.
 
-While learning from online tutorials is encouraged, submitting an unmodified tutorial project is not allowed.
-
-All team members must actively contribute to the shared codebase, and participation will be verified via **Git repository logs**.
+If you develop a strong project, you may have the opportunity to **present it at a conference**. Let me know if you're interested. This is optional and separate from the required video presentation.
 
 ---
 
@@ -57,16 +54,15 @@ Your web application must include the following features:
 ### Weekly Progress via Git Logs (10%)
 
 - This project is larger than individual assignments and requires consistent progress.
-- Your Git commit history will be reviewed to ensure regular contributions.
+- I will review the Git commit history to check that each student contributes regularly to the codebase.
 
 ### Presentation (10%)
 
-- Each group must present their project through a video presentation. All team members must participate.
+- Submit a video demonstration of your app. If you work in a team, everyone must participate.
 
 ### Project Repository Setup
 
-Each group should create **one GitHub repository**.
-All team members must collaborate within this repository.
+Create **one GitHub repository** for your project. If you work in a team, everyone must contribute to that repository.
 
 ---
 
@@ -74,6 +70,6 @@ All team members must collaborate within this repository.
 
 | Deliverable | Description | Deadline |
 | --- | --- | --- |
-| **Project Proposal(10%)** | Submit a **one-page proposal** outlining your web app idea. The proposal should include: <br> - **App Overview**: The overview of the web application, what problems/tasks being addressed, what is unique about your web app, who are the potential users, and any other relevant information. <br> - **Team Responsibilities**: Task distribution among group members (all must contribute to all aspects). <br> - **Database Design**: Rough design of your database "tables" and the details of each table. For now, describe the details of your DB design as if you would implement them using relational databases. In reality, these "tables" will be implemented as Cloud Firestore collections/documents. <br> - **External Services**: Additional third party web-services that you plan to incorporate into the project (if any). | **February 19, 2027** |
+| **Project Proposal(10%)** | Submit a **one-page proposal** outlining your web app idea. The proposal should include: <br> - **App Overview**: The overview of the web application, what problems/tasks being addressed, what is unique about your web app, who are the potential users, and any other relevant information. <br> - **Team Responsibilities**: If you work in a team, explain how you will divide the work. Everyone must contribute to all aspects of the project. <br> - **Database Design**: Rough design of your database "tables" and the details of each table. For now, describe the details of your DB design as if you would implement them using relational databases. In reality, these "tables" will be implemented as Cloud Firestore collections/documents. <br> - **External Services**: Additional third party web-services that you plan to incorporate into the project (if any). | **February 19, 2027** |
 | **Application Development & Deployment(80%)** | Deploy the web app on a **publicly accessible website**. Submit the following on Blackboard: <br> - App URL (e.g., GitHub Pages or another hosting service). <br> - If your web app requires special accounts (for instance, admin account) include the userid(s) and password(s). <br> - Git Repository Link. | **April 26, 2027** |
-| **Presentation(10%)** |  Each group must present their project through a YouTube video presentation. The presentation should cover the app’s purpose, key features, technologies used, and a demonstration. All team members must participate. | **May 1, 2027** |
+| **Video Presentation (10%)** | Submit a YouTube video that demonstrates your app and explains its purpose, key features, and technologies. If you work in a team, everyone must participate. | **April 26, 2027** |
